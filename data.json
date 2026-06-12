@@ -1,0 +1,124 @@
+{
+  "expenses": [
+    {
+      "id": "6a5a8c64-800c-415f-ab4e-d171b3b292eb",
+      "title": "lunch",
+      "amount": 1500,
+      "category": "Food",
+      "date": "2026-06-09",
+      "note": "",
+      "userId": "3def2ce7-05cf-43dd-968e-319ba836a921",
+      "createdAt": "2026-06-09T08:15:19.106Z"
+    },
+    {
+      "id": "8ce0a0d2-6c7e-4526-8fd7-764b019bbacc",
+      "title": "Subscriptions",
+      "amount": 2500,
+      "category": "Entertainment",
+      "date": "2026-06-10",
+      "note": "",
+      "userId": "3def2ce7-05cf-43dd-968e-319ba836a921",
+      "createdAt": "2026-06-10T05:04:27.765Z"
+    },
+    {
+      "id": "f7c9386b-4b25-4f26-a6c0-0af16b6acb99",
+      "title": "COFFEE",
+      "amount": 150,
+      "category": "Food",
+      "date": "2026-06-10",
+      "note": "",
+      "userId": "3def2ce7-05cf-43dd-968e-319ba836a921",
+      "createdAt": "2026-06-10T08:02:55.972Z"
+    },
+    {
+      "id": "8d87fbf3-1e9d-4ace-9dcf-9d56d2d7e61b",
+      "title": "EMI",
+      "amount": 15000,
+      "category": "Bills",
+      "date": "2026-06-10",
+      "note": "",
+      "userId": "3def2ce7-05cf-43dd-968e-319ba836a921",
+      "createdAt": "2026-06-10T08:03:47.839Z"
+    },
+    {
+      "id": "cf8cf064-d277-479e-a9b8-1e4d1fbdd612",
+      "title": "munchies",
+      "amount": 500,
+      "category": "Food",
+      "date": "2026-06-10",
+      "note": "",
+      "userId": "c806a0c3-7012-47b9-b615-91937f8c7668",
+      "createdAt": "2026-06-10T08:05:55.405Z"
+    },
+    {
+      "id": "67e41c19-d775-4be3-89d5-aede087a78f4",
+      "title": "books",
+      "amount": 200,
+      "category": "Education",
+      "date": "2026-06-10",
+      "note": "",
+      "userId": "c806a0c3-7012-47b9-b615-91937f8c7668",
+      "createdAt": "2026-06-10T08:06:53.925Z"
+    },
+    {
+      "id": "c781ff87-8594-40d7-a463-d4d6e2da2d1e",
+      "title": "Rent",
+      "amount": 8000,
+      "category": "Bills",
+      "date": "2026-06-10",
+      "note": "",
+      "userId": "c806a0c3-7012-47b9-b615-91937f8c7668",
+      "createdAt": "2026-06-10T08:08:11.834Z"
+    },
+    {
+      "id": "a289c0f5-2b2c-48b2-b281-7d0b0b40c700",
+      "title": "clothes",
+      "amount": 3000,
+      "category": "Shopping",
+      "date": "2026-06-10",
+      "note": "",
+      "userId": "3948f3c2-2964-4d37-b5d6-abb46b2d93ac",
+      "createdAt": "2026-06-10T08:10:06.477Z"
+    },
+    {
+      "id": "c1991a53-e3f4-4210-9b73-66eb0a0ddc8b",
+      "title": "Diet",
+      "amount": 3000,
+      "category": "Food",
+      "date": "2026-06-10",
+      "note": "",
+      "userId": "3948f3c2-2964-4d37-b5d6-abb46b2d93ac",
+      "createdAt": "2026-06-10T08:10:21.259Z"
+    },
+    {
+      "id": "a3e034d2-2882-4eb7-be3f-595e4995399d",
+      "title": "Netflix",
+      "amount": 500,
+      "category": "Bills",
+      "date": "2026-06-10",
+      "note": "",
+      "userId": "3948f3c2-2964-4d37-b5d6-abb46b2d93ac",
+      "createdAt": "2026-06-10T08:10:49.348Z"
+    },
+    {
+      "id": "afe3b480-1fee-4663-b0de-6e85d82c10e0",
+      "title": "Travel",
+      "amount": 1500,
+      "category": "Other",
+      "date": "2026-06-10",
+      "note": "",
+      "userId": "3948f3c2-2964-4d37-b5d6-abb46b2d93ac",
+      "createdAt": "2026-06-10T08:11:33.209Z"
+    },
+    {
+      "id": "5da0a5e6-19a1-4705-8458-9f6bdfe79e92",
+      "title": "wifi",
+      "amount": 500,
+      "category": "Food",
+      "date": "2026-06-10",
+      "note": "",
+      "userId": "3948f3c2-2964-4d37-b5d6-abb46b2d93ac",
+      "createdAt": "2026-06-10T10:15:58.268Z"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "3def2ce7-05cf-43dd-968e-319ba836a921",
+    "username": "JAYANT",
+    "password": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+    "token": "30a3817a-f11a-412c-9e50-d023b0ee2feb",
+    "budget": 65000,
+    "currency": "INR",
+    "createdAt": "2026-06-09"
+  },
+  {
+    "id": "c806a0c3-7012-47b9-b615-91937f8c7668",
+    "username": "Vaibhav",
+    "password": "7f600bf4f696b1a135eed72532fc515026ac408218bd126c7aa3e2c445ab8e01",
+    "token": "e74fd2b1-64ec-4d95-8d25-75c6791561c4",
+    "budget": 20000,
+    "currency": "INR",
+    "createdAt": "2026-06-10"
+  },
+  {
+    "id": "3948f3c2-2964-4d37-b5d6-abb46b2d93ac",
+    "username": "Kartik",
+    "password": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+    "token": "61bb5645-dbb5-4291-8a78-11bb7c1f8e52",
+    "budget": 15000,
+    "currency": "INR",
+    "createdAt": "2026-06-10"
+  }
+]
